@@ -1,0 +1,4 @@
+ID,name,email,department,designation,salary,joiningDate,city
+1,Arun,arun@example.com,IT,Developer,35000,2026-01-10,Chennai
+2,Praveen,praveen@example.com,HR,Executive,30000,2026-02-15,Bangalore
+3,Vijay,vijay@example.com,Finance,Analyst,40000,2026-03-01,Madurai
